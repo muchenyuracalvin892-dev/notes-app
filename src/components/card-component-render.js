@@ -21,10 +21,10 @@ return(
                           </div>
                            <h1 className='notes-title'>Notes</h1>
                       <div className="cardsContainer">
-                        
-                        <Notecard currentNotes={currentNotes} setCurrentNotes={setCurrentNotes} searched_item={searchiterm} />
                          <AddCard setcurrentnotes={setCurrentNotes} currentNotes={currentNotes} selectedColor={selectedColor} />
            
+                        <Notecard currentNotes={currentNotes} setCurrentNotes={setCurrentNotes} searched_item={searchiterm} />
+                        
                      </div>
               </div>
               </div>

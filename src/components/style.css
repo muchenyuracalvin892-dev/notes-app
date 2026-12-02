@@ -14,7 +14,7 @@ body{
 }
 
 .cardsContainer{
-    background: rgb(92, 161, 230);
+    background: transparent;
     width:97%;
     display: grid;
     grid-gap:10px 30px;
@@ -41,6 +41,10 @@ body{
    font-weight: 1000;
    border-style: none;
     
+}
+.deleteCard:hover{
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+    transform: scale(1.1);
 }
 .cardContainer{
     display: flex;
@@ -69,7 +73,12 @@ height: 40px;
      overflow: hidden;
     white-space: nowrap;
     text-overflow: ellipsis;
-}
+    width:240px;
+    height:45px;
+    font-size: 20px;
+    background-color: transparent;
+    margin-top: 8px;
+}    
 .text{
     
      width:320px;
@@ -171,15 +180,17 @@ textarea:focus{
 .SideNavbar{
      width: 150px;
     height:820px;
-    background-color: rgb(133, 223, 30);
-     
+    background-color: rgb(255, 255, 255);
+     border-right-color: #000000;
+     border-right-style: solid;
+     border-right-width: 1px;
      margin-top: 0px;
 }
 .addColorToNote{
     margin-top: 100px;
 }
 .Section1{
-    background-color: blue;
+    background-color: rgb(255, 255, 255);
     display: flex;
     width: 100%;
     display: flex;
@@ -229,6 +240,8 @@ width: 100%;
     background-color: transparent;
     height: 50px;
     border-top-left-radius: 30px;
+    align-items: center;
+    display: flex;
     
 }
 .card-title{

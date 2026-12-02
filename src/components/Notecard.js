@@ -23,12 +23,12 @@ import { FiTrash2 } from "react-icons/fi";
                 <div className="cardContainer" key={note.id} style={{ backgroundColor: note.color || 'white' }}>
                     <div className='card-top-inner-container'>
                         <div className='title_container'>
-                             <h3 style={{marginLeft:25 ,fontWeight:800}} className='title'>{note.title}</h3>
+                             <textarea  style={{marginLeft:25 ,fontWeight:800}} value={note.title}  className='title' placeholder="Untitled"/>
                         </div>
                         
                           <button className="deleteCard" onClick={() => deleteNote(note.id)}> <FiTrash2 /> </button>
                     </div>
-                    <textarea type="text" className="text" value={note.text} />
+                    <textarea type="text" className="text" value={note.text} placeholder='Untitled'/>
 
                     <div className="cardFooter">
                         <small className="date">{note.date}</small>
