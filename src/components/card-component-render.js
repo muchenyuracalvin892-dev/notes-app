@@ -1,23 +1,32 @@
 
 import AddCard from './AddCard.js'
 import Notecard from './Notecard.js'
-import Navbar from './Navbar.js'
 import SideNavbar from './SideNavbar.js'
+import { FaSearch } from "react-icons/fa";
+import { useState } from 'react';
 
 function Card ({currentNotes,setCurrentNotes}){
+const [searchiterm, setSearchediterm] = useState('');
+   const [selectedColor, setSelectedColor] = useState('');
+       
 return(
        <>
-          
-         <SideNavbar/>
+           <div className="outer-container">
+          <SideNavbar selectedColor={selectedColor} setSelectedColor={setSelectedColor} />
           <div className='Section1'>
-                      <Navbar/>
+                      
+                       <div className="search-container">
+                          <textarea className='search-area' placeholder="Search" value={searchiterm} onChange={(e)=>{setSearchediterm(e.target.value)}} ></textarea>
+                          <FaSearch className="search-icon" />
+                          </div>
                            <h1 className='notes-title'>Notes</h1>
                       <div className="cardsContainer">
                         
-                        <Notecard currentNotes={currentNotes} setCurrentNotes={setCurrentNotes}  />
-                         <AddCard setcurrentnotes={setCurrentNotes} currentNotes={currentNotes} />
+                        <Notecard currentNotes={currentNotes} setCurrentNotes={setCurrentNotes} searched_item={searchiterm} />
+                         <AddCard setcurrentnotes={setCurrentNotes} currentNotes={currentNotes} selectedColor={selectedColor} />
            
                      </div>
+              </div>
               </div>
        </>
        
