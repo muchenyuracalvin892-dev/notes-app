@@ -1,4 +1,6 @@
 {
+  
+  "homepage": "https://muchenyuracalvin892-dev.github.io/notes-app",
   "name": "notes-app",
   "version": "0.1.0",
   "private": true,
@@ -14,10 +16,11 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "test": "react-scripts test",
-    "eject": "react-scripts eject"
+   "predeploy": "npm run build",
+  "deploy": "gh-pages -d build",
+  "start": "react-scripts start",
+  "build": "react-scripts build",
+  "test": "react-scripts test"
   },
   "eslintConfig": {
     "extends": [
