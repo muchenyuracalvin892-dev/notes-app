@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/notes-app/static/css/main.87f4d21a.css",
+    "main.js": "/notes-app/static/js/main.54479611.js",
+    "static/js/453.0dbd76a2.chunk.js": "/notes-app/static/js/453.0dbd76a2.chunk.js",
+    "index.html": "/notes-app/index.html",
+    "main.87f4d21a.css.map": "/notes-app/static/css/main.87f4d21a.css.map",
+    "main.54479611.js.map": "/notes-app/static/js/main.54479611.js.map",
+    "453.0dbd76a2.chunk.js.map": "/notes-app/static/js/453.0dbd76a2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.87f4d21a.css",
+    "static/js/main.54479611.js"
+  ]
+}
