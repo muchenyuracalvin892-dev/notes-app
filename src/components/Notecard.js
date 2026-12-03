@@ -1,8 +1,9 @@
 
 import './style.css';
 import { FiTrash2 } from "react-icons/fi";
+import { useState } from 'react';
  function Notecard({ currentNotes, setCurrentNotes, searched_item }) {
-
+  const [text,settext]=useState(currentNotes);
     const deleteNote = (id) => {
         // Remove the note with the matching ID
         const updatedNotes = currentNotes.filter(
@@ -16,6 +17,12 @@ import { FiTrash2 } from "react-icons/fi";
              const filteredNotes = currentNotes.filter((note) =>
         note.title.toLowerCase().includes(searched_item.toLowerCase())
     );
+
+     const handlechange = (e)=>{
+         const newContent = e.target.value;
+      
+           
+       }  
     return (
         <>
             
@@ -28,7 +35,7 @@ import { FiTrash2 } from "react-icons/fi";
                         
                           <button className="deleteCard" onClick={() => deleteNote(note.id)}> <FiTrash2 /> </button>
                     </div>
-                    <textarea type="text" className="text" value={note.text} placeholder='Untitled'/>
+                    <textarea type="text" className="text" value={note.text} placeholder='Untitled' onChange={handlechange}/>
 
                     <div className="cardFooter">
                         <small className="date">{note.date}</small>
