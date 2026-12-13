@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/notes-app/static/css/main.f3211a6d.css",
-    "main.js": "/notes-app/static/js/main.2e3b09c8.js",
+    "main.css": "/notes-app/static/css/main.e138f00b.css",
+    "main.js": "/notes-app/static/js/main.ec0718b8.js",
     "static/js/453.0dbd76a2.chunk.js": "/notes-app/static/js/453.0dbd76a2.chunk.js",
     "index.html": "/notes-app/index.html",
-    "main.f3211a6d.css.map": "/notes-app/static/css/main.f3211a6d.css.map",
-    "main.2e3b09c8.js.map": "/notes-app/static/js/main.2e3b09c8.js.map",
+    "main.e138f00b.css.map": "/notes-app/static/css/main.e138f00b.css.map",
+    "main.ec0718b8.js.map": "/notes-app/static/js/main.ec0718b8.js.map",
     "453.0dbd76a2.chunk.js.map": "/notes-app/static/js/453.0dbd76a2.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.f3211a6d.css",
-    "static/js/main.2e3b09c8.js"
+    "static/css/main.e138f00b.css",
+    "static/js/main.ec0718b8.js"
   ]
 }
